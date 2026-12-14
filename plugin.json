@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "frapea-motion",
+  "description": "Animated motion graphics made from code: the agent writes the animation, your browser renders it live, and you export a video. Free.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Frapea",
+    "url": "https://frapea.com"
+  },
+  "homepage": "https://motion.frapea.com/connect",
+  "repository": "https://github.com/hellofrapea/frapea-motion-mcp",
+  "license": "MIT",
+  "keywords": [
+    "motion-graphics",
+    "animation",
+    "video",
+    "titles",
+    "lower-thirds",
+    "explainer",
+    "react",
+    "mcp"
+  ]
+}
